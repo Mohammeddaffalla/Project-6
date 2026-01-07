@@ -1,0 +1,177 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+.navbar ul{
+    margin: auto;
+    gap: 15px;
+}
+.navbar ul li{
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.hero{
+    padding-top: 100px;
+}
+
+
+#services .card{
+    box-shadow: 0px 5px 15px 0px rgba(128, 112, 22, 0.2);
+    border-bottom: #e44d37 solid 8px;
+
+}
+
+#about .card{
+    box-shadow: 0px 5px 15px 0px rgba(128, 112, 22, 0.2);
+    
+
+}
+#about .card i{
+      color: #ee600d;
+      font-size: 49px;
+}
+#features .card i{
+    color: #ee600d;
+    
+}
+
+.card{
+    border-radius: 10px;
+}
+
+#nexttt .container{
+    display: flex;
+}
+
+#nexttt .container .row{
+gap: 10px;
+
+
+}
+#sec .card{
+        box-shadow: 0px 5px 15px 0px rgba(128, 112, 22, 0.2);
+}
+#sec .card i{
+color: #e44d37;
+    
+}
+#project .card{
+    box-shadow: 0px 5px 15px 0px rgba(128, 112, 22, 0.2);
+
+}
+
+.btn{
+   background-color:#FE573E;
+   color: #fff;
+   border-radius: 10px;
+} 
+
+#Learn .card,input,textarea{
+    box-shadow: 0px 5px 15px 0px rgba(128, 112, 22, 0.2);
+
+}
+#exampleFormControlInput1t{
+   border-radius: 15px;
+   border: #e44d37;
+}
+ 
+footer{
+    height: 300px;
+    background-color: #e44d37;
+}
+.footer .container{
+    justify-content: center;
+    align-items: center;
+}
+.footer{
+
+background-color: #e44d37;
+}
+.social-icons{
+     display: flex; 
+    gap: 5px;
+     justify-content: center; 
+  align-items:start; 
+  
+}
+
+.social-icons a{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 30px;         
+  height: 30px;
+  border-radius: 50%;  
+  background-color:  #fff;
+  color: #e44d37;       
+  font-size: 20px;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+li::after{
+    content: "";
+    position: absolute;
+    background-color: #e44d37;;
+
+    /* bottom: 0; */
+    transform: translateX(-50%) scaleX(0);
+    transform-origin: center;
+    width: 4%;
+    height: 2px;
+    transition: transform 0.3s ease;
+    margin-left: 34px;
+}
+
+ li:hover::after{
+    transform: translateX(-50%) scaleX(1);
+    
+}
+#btn:hover{
+    background-color: black;
+    color: #fff;
+}
+
+ 
+@media(max-width:576px){
+footer{
+    background-color: #e44d37;
+}
+
+
+#features .container .card{
+    width: 100%;
+}
+#btn{
+    display: none;
+}
+#learn .card{
+    width: 100%;
+    font-size: 30px;
+    background-color: #ee600d;
+    
+}
+#learn .card h4{
+    color: #e44d37;
+}
+}
+
+@media(max-width:768px){
+ 
+.card{
+    width: 100%;
+}
+#btn{
+    display: none;
+}
+    
+}
+@media(max-width:900px){
+
+}
+@media(max-width:1200px){
+
+}
